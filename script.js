@@ -344,7 +344,7 @@ function finishReport() {
             addMessage(summary, 'bot');
             setTimeout(() => {
                 const whatsappMsg = encodeURIComponent(summary);
-                const whatsappUrl = `https://wa.me/50370901299?text=${whatsappMsg}`;
+                const whatsappUrl = `https://wa.me/50372495895?text=${whatsappMsg}`;
 
                 renderOptions([
                     { text: "Confirmar Pedido vía WhatsApp ✅", value: 'send_whatsapp', display: "Enviar Pedido" },
