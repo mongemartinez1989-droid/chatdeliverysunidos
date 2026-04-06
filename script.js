@@ -28,7 +28,7 @@ window.onload = () => {
             { text: "1. Comida / Restaurante 🍕", value: "Comida / Restaurante" },
             { text: "2. Mandado / Paquete 📦", value: "Mandado / Paquete" },
             { text: "3. Farmacia o Supermercado 💊", value: "Farmacia o Supermercado" },
-            { text: "4. Hablar con asistente de IA 🤖", value: "chat_with_ai" }
+           
         ]);
     }, 600);
 };
